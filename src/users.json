@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "username": "student1",
+      "password": "studentpass",
+      "role": "student"
+    },
+    {
+      "username": "clubadmin1",
+      "password": "clubpass",
+      "role": "club_admin"
+    },
+    {
+      "username": "federation1",
+      "password": "federationpass",
+      "role": "federation_admin"
+    }
+  ]
+}

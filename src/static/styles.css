@@ -28,6 +28,34 @@ header h1 {
   margin-bottom: 10px;
 }
 
+#auth-bar {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+#login-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+#login-form input {
+  padding: 8px;
+  border: 1px solid #c5cae9;
+  border-radius: 4px;
+  min-width: 150px;
+}
+
+#auth-status {
+  margin: 0;
+  font-size: 14px;
+}
+
 main {
   display: flex;
   flex-wrap: wrap;
@@ -149,6 +177,11 @@ section h3 {
   font-size: 16px;
 }
 
+#signup-help-text {
+  margin-bottom: 12px;
+  color: #555;
+}
+
 button {
   background-color: #1a237e;
   color: white;
@@ -162,6 +195,11 @@ button {
 
 button:hover {
   background-color: #3949ab;
+}
+
+button:disabled {
+  background-color: #9fa8da;
+  cursor: not-allowed;
 }
 
 .message {
